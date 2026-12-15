@@ -1,0 +1,19 @@
+{
+  "name": "@autoposter/platform-specs",
+  "version": "0.1.0",
+  "description": "Caption limits, image and video sizes, lengths, aspect ratios and formats for X, Instagram, TikTok, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and more, as JSON",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./specs.json": "./specs.json"
+  },
+  "files": ["index.js", "index.d.ts", "specs.json", "README.md"],
+  "scripts": { "test": "node --test test.js" },
+  "license": "MIT",
+  "homepage": "https://autoposter.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/autoposterai/platform-specs.git" },
+  "keywords": ["social-media", "instagram", "tiktok", "youtube", "linkedin", "twitter", "video-specs", "image-size", "caption-length", "aspect-ratio"],
+  "publishConfig": { "access": "public" }
+}

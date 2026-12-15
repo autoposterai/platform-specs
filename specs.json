@@ -1,0 +1,527 @@
+{
+  "updatedAt": "2026-12-15",
+  "platforms": {
+    "twitter": {
+      "captionMaxLength": 280,
+      "maxFiles": 4,
+      "image": {
+        "maxSize": 5242880,
+        "formats": [
+          "jpg",
+          "jpeg",
+          "png",
+          "webp",
+          "gif"
+        ],
+        "minWidth": 32,
+        "maxWidth": 4096,
+        "minHeight": 32,
+        "maxHeight": 4096
+      },
+      "gif": {
+        "maxSize": 15728640,
+        "formats": [
+          "gif"
+        ]
+      },
+      "video": {
+        "maxSize": 536870912,
+        "formats": [
+          "mp4",
+          "mov"
+        ],
+        "maxDuration": 140,
+        "minDuration": 0.5,
+        "minWidth": 32,
+        "maxWidth": 1920,
+        "minHeight": 32,
+        "maxHeight": 1920,
+        "maxFps": 60,
+        "aspectRatio": [
+          "16:9",
+          "9:16",
+          "1:1",
+          "4:5",
+          "2:3",
+          "1.91:1"
+        ]
+      }
+    },
+    "facebook": {
+      "captionMaxLength": 63206,
+      "maxFiles": 10,
+      "image": {
+        "maxSize": 4194304,
+        "formats": [
+          "jpeg",
+          "jpg",
+          "png",
+          "gif",
+          "tiff",
+          "bmp"
+        ]
+      },
+      "gif": {
+        "maxSize": 8388608,
+        "formats": [
+          "gif"
+        ]
+      },
+      "video": {
+        "maxSize": 4294967296,
+        "formats": [
+          "mp4",
+          "mov"
+        ],
+        "maxDuration": 14400,
+        "minWidth": 120,
+        "maxWidth": 4096,
+        "minHeight": 120,
+        "maxHeight": 4096,
+        "minFps": 16,
+        "maxFps": 60
+      },
+      "story": {
+        "formats": [
+          "mp4"
+        ],
+        "maxDuration": 60,
+        "minDuration": 3,
+        "minWidth": 540,
+        "maxWidth": 1920,
+        "minHeight": 960,
+        "maxHeight": 1920,
+        "minFps": 24,
+        "maxFps": 60,
+        "aspectRatio": [
+          "9:16"
+        ]
+      },
+      "reel": {
+        "formats": [
+          "mp4"
+        ],
+        "maxDuration": 90,
+        "minDuration": 3,
+        "minWidth": 540,
+        "maxWidth": 1920,
+        "minHeight": 960,
+        "maxHeight": 1920,
+        "minFps": 24,
+        "maxFps": 60,
+        "aspectRatio": [
+          "9:16",
+          "16:9",
+          "1:1",
+          "4:5"
+        ]
+      }
+    },
+    "instagram": {
+      "captionMaxLength": 2200,
+      "requiresMedia": "any",
+      "maxFiles": 10,
+      "image": {
+        "maxSize": 8388608,
+        "formats": [
+          "jpeg",
+          "jpg"
+        ],
+        "minWidth": 320,
+        "maxWidth": 1440,
+        "minHeight": 320,
+        "maxHeight": 1440,
+        "aspectRatio": [
+          "1:1",
+          "4:5",
+          "16:9",
+          "1.91:1"
+        ]
+      },
+      "video": {
+        "maxSize": 1073741824,
+        "formats": [
+          "mp4",
+          "mov"
+        ],
+        "maxDuration": 900,
+        "minDuration": 3,
+        "minWidth": 320,
+        "maxWidth": 1920,
+        "minHeight": 320,
+        "maxHeight": 1920,
+        "minFps": 23,
+        "maxFps": 60,
+        "aspectRatio": [
+          "9:16",
+          "1:1",
+          "4:5",
+          "16:9",
+          "1.91:1"
+        ]
+      },
+      "story": {
+        "formats": [
+          "mp4"
+        ],
+        "maxDuration": 60,
+        "minDuration": 3,
+        "maxSize": 104857600,
+        "minWidth": 500,
+        "maxWidth": 1920,
+        "minHeight": 889,
+        "maxHeight": 1920,
+        "minFps": 24,
+        "maxFps": 60,
+        "aspectRatio": [
+          "9:16"
+        ]
+      },
+      "reel": {
+        "formats": [
+          "mp4",
+          "mov"
+        ],
+        "maxDuration": 900,
+        "minDuration": 3,
+        "maxSize": 1073741824,
+        "minWidth": 500,
+        "maxWidth": 1920,
+        "minHeight": 889,
+        "maxHeight": 1920,
+        "minFps": 23,
+        "maxFps": 60,
+        "aspectRatio": [
+          "9:16",
+          "1:1",
+          "4:5",
+          "16:9",
+          "1.91:1"
+        ]
+      }
+    },
+    "linkedin": {
+      "captionMaxLength": 3000,
+      "maxFiles": 9,
+      "image": {
+        "maxSize": 5242880,
+        "formats": [
+          "jpg",
+          "jpeg",
+          "png",
+          "gif"
+        ],
+        "minWidth": 401,
+        "maxWidth": 7680,
+        "maxHeight": 4320,
+        "aspectRatio": [
+          "1.91:1",
+          "1:1",
+          "4:5"
+        ]
+      },
+      "gif": {
+        "maxSize": 5242880,
+        "formats": [
+          "gif"
+        ]
+      },
+      "video": {
+        "maxSize": 5368709120,
+        "minSize": 76800,
+        "formats": [
+          "mp4",
+          "mov",
+          "webm"
+        ],
+        "maxDuration": 900,
+        "minDuration": 3,
+        "minWidth": 256,
+        "maxWidth": 4096,
+        "minHeight": 144,
+        "maxHeight": 2304,
+        "minFps": 10,
+        "maxFps": 60,
+        "aspectRatio": [
+          "16:9",
+          "1:1",
+          "4:5",
+          "9:16"
+        ]
+      }
+    },
+    "tiktok": {
+      "captionMaxLength": 2200,
+      "requiresMedia": "any",
+      "maxFiles": 35,
+      "image": {
+        "maxSize": 20971520,
+        "formats": [
+          "webp",
+          "jpeg",
+          "jpg"
+        ],
+        "maxWidth": 1080,
+        "maxHeight": 1920
+      },
+      "video": {
+        "maxSize": 4294967296,
+        "formats": [
+          "mp4",
+          "webm",
+          "mov"
+        ],
+        "maxDuration": 600,
+        "minDuration": 3,
+        "minWidth": 360,
+        "maxWidth": 4096,
+        "minHeight": 360,
+        "maxHeight": 4096,
+        "minFps": 23,
+        "maxFps": 60,
+        "aspectRatio": [
+          "9:16",
+          "1:1",
+          "16:9"
+        ]
+      }
+    },
+    "youtube": {
+      "captionMaxLength": 5000,
+      "requiresMedia": "video",
+      "video": {
+        "maxSize": 137438953472,
+        "formats": [
+          "mp4",
+          "mov",
+          "avi",
+          "wmv",
+          "flv",
+          "3gpp",
+          "webm",
+          "dnxhr",
+          "prores"
+        ],
+        "maxDuration": 43200,
+        "minWidth": 426,
+        "maxWidth": 7680,
+        "minHeight": 240,
+        "maxHeight": 4320
+      },
+      "short": {
+        "maxSize": 1073741824,
+        "formats": [
+          "mp4",
+          "mov",
+          "webm"
+        ],
+        "maxDuration": 180,
+        "minDuration": 3,
+        "aspectRatio": [
+          "9:16",
+          "1:1"
+        ]
+      }
+    },
+    "pinterest": {
+      "captionMaxLength": 500,
+      "titleMaxLength": 100,
+      "requiresMedia": "any",
+      "maxFiles": 5,
+      "image": {
+        "maxSize": 20971520,
+        "formats": [
+          "png",
+          "jpeg",
+          "jpg",
+          "gif"
+        ],
+        "aspectRatio": [
+          "1:1",
+          "2:3"
+        ]
+      },
+      "gif": {
+        "maxSize": 20971520,
+        "formats": [
+          "gif"
+        ]
+      },
+      "video": {
+        "maxSize": 2147483648,
+        "formats": [
+          "mp4",
+          "mov",
+          "m4v"
+        ],
+        "maxDuration": 900,
+        "minDuration": 4,
+        "aspectRatio": [
+          "1:1",
+          "2:3",
+          "4:5",
+          "9:16"
+        ]
+      }
+    },
+    "threads": {
+      "captionMaxLength": 500,
+      "maxFiles": 10,
+      "image": {
+        "maxSize": 8388608,
+        "formats": [
+          "jpeg",
+          "jpg"
+        ],
+        "minWidth": 320,
+        "maxWidth": 1440
+      },
+      "video": {
+        "maxSize": 1073741824,
+        "formats": [
+          "mp4",
+          "mov"
+        ],
+        "maxDuration": 300,
+        "minDuration": 1,
+        "maxWidth": 1920,
+        "minFps": 23,
+        "maxFps": 60
+      }
+    },
+    "telegram": {
+      "captionMaxLength": 4096,
+      "maxFiles": 10,
+      "image": {
+        "maxSize": 10485760,
+        "formats": [
+          "jpeg",
+          "jpg",
+          "png",
+          "webp",
+          "gif"
+        ]
+      },
+      "gif": {
+        "maxSize": 10485760,
+        "formats": [
+          "gif"
+        ]
+      },
+      "video": {
+        "maxSize": 52428800,
+        "formats": [
+          "mp4",
+          "mov"
+        ],
+        "maxDuration": 600,
+        "minDuration": 1
+      }
+    },
+    "bluesky": {
+      "captionMaxLength": 300,
+      "maxFiles": 4,
+      "image": {
+        "maxSize": 2097152,
+        "formats": [
+          "jpeg",
+          "jpg",
+          "png",
+          "webp",
+          "gif"
+        ],
+        "maxWidth": 4000,
+        "maxHeight": 4000
+      },
+      "video": {
+        "maxSize": 314572800,
+        "formats": [
+          "mp4",
+          "mov",
+          "webm"
+        ],
+        "maxDuration": 600
+      }
+    },
+    "mastodon": {
+      "captionMaxLength": 500,
+      "maxFiles": 4,
+      "image": {
+        "maxSize": 16777216,
+        "formats": [
+          "jpeg",
+          "jpg",
+          "png",
+          "gif",
+          "webp"
+        ]
+      },
+      "video": {
+        "maxSize": 41943040,
+        "formats": [
+          "mp4",
+          "webm"
+        ]
+      }
+    },
+    "wordpress": {
+      "captionMaxLength": 60000,
+      "titleMaxLength": 255,
+      "maxFiles": 1,
+      "image": {
+        "maxSize": 20971520,
+        "formats": [
+          "jpeg",
+          "jpg",
+          "png",
+          "gif",
+          "webp"
+        ]
+      },
+      "video": {
+        "maxSize": 52428800,
+        "formats": [
+          "mp4",
+          "webm",
+          "mov"
+        ]
+      }
+    },
+    "discord": {
+      "captionMaxLength": 2000,
+      "maxFiles": 10,
+      "image": {
+        "maxSize": 26214400,
+        "formats": [
+          "jpeg",
+          "jpg",
+          "png",
+          "gif",
+          "webp"
+        ]
+      },
+      "video": {
+        "maxSize": 26214400,
+        "formats": [
+          "mp4",
+          "webm",
+          "mov"
+        ]
+      }
+    },
+    "google_business": {
+      "captionMaxLength": 1500,
+      "maxFiles": 1,
+      "image": {
+        "maxSize": 5242880,
+        "formats": [
+          "jpeg",
+          "jpg",
+          "png"
+        ],
+        "minWidth": 250,
+        "minHeight": 250
+      }
+    }
+  }
+}
